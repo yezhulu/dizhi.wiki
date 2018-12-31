@@ -4,7 +4,7 @@
 
 # 本站永久地址   
 
-# [https://www.yezhulu.com  （别忘记加https://）](https://www.yezhulu.com)
+# [https://www.yezhulu.com](https://www.yezhulu.com)   （别忘记加https://）
 
 
 `---------------------------------------------------------------------------------------`
